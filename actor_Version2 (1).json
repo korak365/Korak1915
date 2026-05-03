@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "shopify-store-discovery-scraper",
+    "title": "Shopify Store Discovery Scraper",
+    "description": "Identifies newly launched Shopify stores by scanning specific IP ranges.",
+    "version": "0.0",
+    "meta": {
+        "templateId": "ai-generated-actor",
+        "generatedBy": "Claude"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

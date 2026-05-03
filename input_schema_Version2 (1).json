@@ -1,0 +1,36 @@
+{
+    "title": "Input schema of the Shopify Store Discovery Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "IP addresses or ranges to scan for Shopify stores.",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://192.168.1.1"
+                }
+            ]
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max Requests per Crawl",
+            "type": "integer",
+            "description": "Maximum number of IP addresses to scan.",
+            "default": 100
+        },
+        "ipRange": {
+            "title": "IP Range",
+            "type": "string",
+            "description": "IP range in CIDR notation (e.g., 192.168.1.0/24).",
+            "default": "192.168.1.0/24"
+        },
+        "timeout": {
+            "title": "Request Timeout (ms)",
+            "type": "integer",
+            "description": "Timeout for each request in milliseconds.",
+            "default": 5000
+        }
+    }
+}

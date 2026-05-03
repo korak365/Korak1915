@@ -1,0 +1,41 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["storeUrl", "storeName", "theme", "launchDate", "productCount", "storeStatus"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "storeUrl": {
+                        "label": "Store URL",
+                        "format": "link"
+                    },
+                    "storeName": {
+                        "label": "Store Name",
+                        "format": "text"
+                    },
+                    "theme": {
+                        "label": "Shopify Theme",
+                        "format": "text"
+                    },
+                    "launchDate": {
+                        "label": "Launch Date",
+                        "format": "date"
+                    },
+                    "productCount": {
+                        "label": "Product Count",
+                        "format": "number"
+                    },
+                    "storeStatus": {
+                        "label": "Store Status",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}
